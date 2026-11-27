@@ -12,6 +12,7 @@ Package `evalkit` (Scientific LLM Evaluation Toolkit). Read this before opening 
 | `docs/methods.md` | Per tool: algorithm, assumptions, validation as measured, references |
 | `docs/img/` | Screenshots used by the README (`home.png`, `tools.png`, `result_*.png`, `tool_*.png`, `explorer.png`) |
 | `run_web.py` | Starts the FastAPI app on http://127.0.0.1:8278 |
+| `app.sh`, `start.sh`, `stop.sh` | Start/stop the web app in the background (`./app.sh start\|stop\|status\|restart [--port N] [--open]`; pid, port and log in `.run/`, git-ignored); first start creates `.venv` if needed |
 | `requirements*.txt`, `pyproject.toml` | Pinned dependencies (numpy, scipy, pandas, fastapi ...; no LLM SDK) |
 
 ## Framework modules (`evalkit/`)
