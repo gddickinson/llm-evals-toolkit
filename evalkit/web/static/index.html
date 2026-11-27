@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scientific LLM Evaluation Toolkit</title>
+<meta name="description" content="Measure how well language models do scientific work: scoring with units and tolerances, rubric grading, rater agreement, confidence intervals, calibration, contamination checks, judge bias, pass@k and model rankings.">
+<link rel="icon" href="static/icon.svg">
+<link rel="stylesheet" href="static/style.css">
+<link rel="stylesheet" href="static/style_app.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<header class="top">
+  <a class="brand" href="#/"><span class="mark"></span>EVALS</a>
+  <nav class="groups">
+    <a href="#/tools" data-nav="tools">Tools</a>
+    <a href="#/workflows" data-nav="workflows">Workflows</a>
+    <a href="#/explorer" data-nav="explorer">Explorer</a>
+    <a href="#/glossary" data-nav="glossary">Glossary</a>
+    <details><summary>Docs</summary><div class="menu">
+      <a href="#/readme" data-nav="readme">README</a>
+      <a href="#/usage" data-nav="usage">Usage guide</a>
+      <a href="#/methods" data-nav="methods">Methods and validation</a>
+      <a href="#/about" data-nav="about">About</a>
+    </div></details>
+  </nav>
+  <div class="right"><a class="small mute" href="https://github.com/gddickinson/llm-evals-toolkit" target="_blank" rel="noopener">GitHub</a></div>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer class="foot">Scientific LLM Evaluation Toolkit · <a href="https://github.com/gddickinson/llm-evals-toolkit">source on GitHub</a> · <span id="mode"></span></footer>
+<script type="module" src="static/main.js"></script>
+</body>
+</html>

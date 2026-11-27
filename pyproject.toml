@@ -1,0 +1,26 @@
+[project]
+name = "llm-evals-toolkit"
+version = "0.1.0"
+description = "Measure how well language models do scientific work: scoring with units and tolerances, rubric grading, rater agreement, confidence intervals, calibration, contamination checks, judge bias, pass@k and model rankings."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "George Dickinson" }]
+
+[project.scripts]
+evalkit = "evalkit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["evalkit*"]
+
+[tool.setuptools.package-data]
+"evalkit.web" = ["static/*", "static/**/*"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
